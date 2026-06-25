@@ -1,0 +1,9 @@
+{
+    "1_o_que_e_cloud_computing": "Cloud Computing é o fornecimento de recursos computacionais pela internet, como servidores, armazenamento, bancos de dados e aplicações, sem a necessidade de infraestrutura local.",
+    "2_diferenca_entre_iaas_paas_saas": "IaaS fornece infraestrutura virtualizada; PaaS fornece uma plataforma pronta para executar aplicações; SaaS oferece softwares prontos para uso através da internet.",
+    "3_como_cloud_se_aplica_ao_projeto": "A computação em nuvem permite hospedar a API, banco de dados e demais serviços em servidores acessíveis pela internet, facilitando o acesso, escalabilidade e disponibilidade do sistema.",
+    "4_o_que_precisa_estar_pronto_antes_do_deploy": "O código deve estar funcionando, as dependências definidas, as variáveis de ambiente configuradas, os testes realizados e os arquivos de configuração preparados para produção.",
+    "5_por_que_nao_colocar_segredos_no_codigo": "Senhas, tokens e chaves de acesso não devem ficar no código porque podem ser expostos em repositórios, comprometendo a segurança da aplicação e dos dados.",
+    "6_por_que_criar_env_example": "O arquivo .env.example serve para documentar quais variáveis de ambiente são necessárias para executar o projeto sem expor valores reais e informações sensíveis.",
+    "7_por_que_esta_aula_prepara_para_docker": "Porque ensina a organizar dependências, configurar variáveis de ambiente, estruturar a aplicação e preparar o ambiente de execução, conceitos fundamentais para a criação de contêineres Docker."
+}

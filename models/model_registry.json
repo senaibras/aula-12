@@ -1,0 +1,13 @@
+{
+    "model_name": "modelo_manutencao_preditiva",
+    "model_version": "0.4.0",
+    "artifact_path": "models/modelo_manutencao_v0_4_0.joblib",
+    "features": [
+        "temperatura_motor",
+        "vibracao_motor",
+        "corrente_motor",
+        "horas_operacao"
+    ],
+    "stage": "development",
+    "created_at": "2026-06-25T23:09:58.095156"
+}
